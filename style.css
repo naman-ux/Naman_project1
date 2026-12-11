@@ -1,0 +1,16 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+.navbar a { text-decoration: none; }
+.card { border-radius: 6px; }
+.recipe-img { width: 100%; height: 210px; object-fit: cover; }
+.btn { min-height: 44px; }
+.form-control { min-height: 44px; }
+#saved { position: fixed; top: 75px; right: 15px; z-index: 10; }
+body.dark { background: #202020; color: #f1f1f1; }
+.dark .card { background: #303030; color: #f1f1f1; border-color: #555; }
+.dark .form-control { background: #303030; color: white; border-color: #999; }
+.dark .form-control::placeholder { color: #ccc; }
+.dark .btn-outline-secondary { color: #ddd; border-color: #aaa; }
